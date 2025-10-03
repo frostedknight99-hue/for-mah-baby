@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFB6C1">
+    <title>💕 Love Messages for You</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Animated Background -->
+        <div class="hearts-bg"></div>
+        
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Header -->
+            <div class="header">
+                <h1 class="title">💕 Messages for You 💕</h1>
+                <p class="subtitle">5 beautiful love letters waiting for you each day!</p>
+                <div class="streak">
+                    <span class="streak-emoji">🔥</span>
+                    <span class="streak-count" id="streakCount">0</span>
+                    <span class="streak-text">day streak!</span>
+                </div>
+            </div>
+
+            <!-- Bottles Container -->
+            <div class="bottles-container" id="bottlesContainer">
+                <!-- Bottles will be generated here -->
+            </div>
+
+            <!-- Today's Message Card -->
+            <div class="message-card hidden" id="messageCard">
+                <div class="message-header">
+                    <span class="message-date" id="messageDate"></span>
+                    <button class="close-btn" id="closeBtn">✕</button>
+                </div>
+                <div class="message-content">
+                    <div class="message-emoji">💖</div>
+                    <p class="message-text" id="messageText"></p>
+                    <div class="message-from">— From someone who loves you 💕</div>
+                </div>
+                <button class="share-btn" id="shareBtn">Share This Message 💝</button>
+            </div>
+
+            <!-- Stats Card -->
+            <div class="stats-card">
+                <h3 class="stats-title">Your Love Stats 📊</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-value" id="totalMessages">0</div>
+                        <div class="stat-label">Messages Read</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="daysActive">0</div>
+                        <div class="stat-label">Days Active</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="favoritesCount">0</div>
+                        <div class="stat-label">Favorites ❤️</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- All Messages Archive -->
+            <div class="archive-section">
+                <h3 class="archive-title">📜 Message Archive</h3>
+                <p class="archive-subtitle">All the sweet messages you've received</p>
+                <div class="archive-grid" id="archiveGrid">
+                    <!-- Archive items will be generated here -->
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p class="footer-text">Made with endless love 💗</p>
+                <p class="footer-subtext">5 new love letters appear every day at midnight ✨</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Container -->
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <script src="messages.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
